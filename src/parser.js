@@ -4,5 +4,6 @@ function parseJson(jsonString) {
     } catch (error) {
         throw new Error('Invalid JSON');
     }
+}
 
-// Intentional syntax error: omitted closing curly brace
+module.exports = { parseJson };
